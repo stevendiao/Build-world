@@ -1,0 +1,19 @@
+[project]
+name = "twitter-kol-agent"
+version = "0.1.0"
+description = "An agent that monitors Twitter KOLs and collects their tweets and engagement data"
+requires-python = ">=3.10"
+dependencies = [
+    "tweepy>=4.14,<5",
+    "supabase>=2.0,<3",
+    "schedule>=1.2,<2",
+    "python-dotenv>=1.0,<2",
+    "click>=8.0,<9",
+]
+
+[project.scripts]
+kol-agent = "src.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends._legacy:_Backend"
